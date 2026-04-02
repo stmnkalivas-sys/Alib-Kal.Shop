@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Alib-Kal.Shop</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body style="font-family: Arial; text-align: center;">
+
+<h1>Welcome to Alib-Kal.Shop</h1>
+<p>Handmade bracelets and rings</p>
+
+<hr>
+
+<h2>Bracelet</h2>
+<img src="https://via.placeholder.com/200">
+<p>Price: 10€</p>
+<a href="https://www.paypal.com">Buy Now</a>
+
+<hr>
+
+<h2>Ring</h2>
+<img src="https://via.placeholder.com/200">
+<p>Price: 15€</p>
+<a href="https://www.paypal.com">Buy Now</a>
+
+</body>
+</html>
